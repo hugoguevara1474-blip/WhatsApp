@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alpha Centinel | VIP Forex & Crypto Signals</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;700;800&display=swap');
+        
+        :root {
+            --wa-green: #25D366;
+            --dark-bg: #060709;
+            --card-bg: rgba(15, 18, 24, 0.8);
+            --crypto-gold: #f7931a;
+            --forex-blue: #357abd;
+        }
+
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: var(--dark-bg);
+            color: #ffffff;
+            scroll-behavior: smooth;
+        }
+
+        .glass {
+            background: var(--card-bg);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 28px;
+        }
+
+        .text-gradient {
+            background: linear-gradient(135deg, #25D366 0%, #128C7E 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .btn-glow {
+            box-shadow: 0 0 20px rgba(37, 211, 102, 0.3);
+            transition: all 0.3s ease;
+        }
+
+        .btn-glow:hover {
+            box-shadow: 0 0 35px rgba(37, 211, 102, 0.5);
+            transform: translateY(-2px);
+        }
+
+        .wa-bubble-in {
+            background: #202c33;
+            border-radius: 0 16px 16px 16px;
+            position: relative;
+        }
+        
+        .signal-forex { border-left: 4px solid var(--forex-blue); }
+        .signal-crypto { border-left: 4px solid var(--crypto-gold); }
+
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 4px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: rgba(255,255,255,0.1);
+            border-radius: 10px;
+        }
+
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+            100% { transform: translateY(0px); }
+        }
+        .float-animation { animation: float 4s ease-in-out infinite; }
+    </style>
+</head>
+<body class="overflow-x-hidden">
+
+    <!-- Header / Nav -->
+    <nav class="fixed w-full z-50 top-0 px-6 py-5 bg-black/40 backdrop-blur-xl border-b border-white/5">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 bg-gradient-to-br from-green-400 to-green-600 rounded-xl flex items-center justify-center shadow-lg shadow-green-500/20">
+                    <i class="fa-solid fa-bolt-lightning text-black text-xl"></i>
+                </div>
+                <span class="text-xl font-extrabold tracking-tighter uppercase">Alpha<span class="text-green-500">Centinel</span></span>
+            </div>
+            
+            <a href="https://wa.me/34604889057?text=Hola,%20quiero%20entrar%20al%20grupo%20VIP" target="_blank" class="hidden lg:flex items-center gap-2 bg-white/5 hover:bg-white/10 px-5 py-2.5 rounded-full border border-white/10 transition text-sm font-semibold">
+                <i class="fa-brands fa-whatsapp text-green-500"></i> Soporte VIP +34 604 88 90 57
+            </a>
+
+            <a href="https://wa.me/34604889057?text=Hola,%20quiero%20entrar%20al%20grupo%20VIP" target="_blank" class="bg-green-500 text-black px-6 py-2.5 rounded-full font-bold text-sm btn-glow">
+                UNIRME AHORA
+            </a>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="relative pt-40 pb-24 px-6">
+        <div class="absolute top-0 left-1/4 w-96 h-96 bg-green-500/10 rounded-full blur-[120px] -z-10"></div>
+        <div class="absolute bottom-0 right-1/4 w-96 h-96 bg-emerald-500/10 rounded-full blur-[120px] -z-10"></div>
+
+        <div class="max-w-7xl mx-auto grid lg:grid-cols-2 gap-16 items-center">
+            <div class="text-center lg:text-left">
+                <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-green-500/10 border border-green-500/20 text-green-400 text-xs font-bold mb-8 tracking-widest uppercase">
+                    <span class="w-2 h-2 rounded-full bg-green-500 animate-pulse"></span>
+                    Bot VIP: Forex & Cripto
+                </div>
+                <h1 class="text-5xl md:text-7xl font-extrabold leading-tight mb-8">
+                    Señales de <span class="text-gradient">Alta Precisión</span> en tu Móvil.
+                </h1>
+                <p class="text-gray-400 text-lg md:text-xl mb-10 max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+                    Recibe alertas de mercado en tiempo real. Estrategias probadas para Forex y Cripto directamente a tu WhatsApp.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+                    <a href="https://wa.me/34604889057?text=Hola,%20quiero%20entrar%20al%20grupo%20VIP" target="_blank" class="bg-green-500 text-black px-10 py-5 rounded-2xl font-black text-lg btn-glow flex items-center justify-center gap-3">
+                        <i class="fa-brands fa-whatsapp text-2xl"></i> QUIERO SER VIP
+                    </a>
+                    <a href="#how" class="bg-white/5 border border-white/10 hover:bg-white/10 px-10 py-5 rounded-2xl font-bold text-lg transition flex items-center justify-center">
+                        Cómo funciona
+                    </a>
+                </div>
+                
+                <div class="mt-12 flex items-center justify-center lg:justify-start gap-8 opacity-60">
+                    <div class="text-center">
+                        <div class="text-2xl font-bold text-white">Forex</div>
+                        <div class="text-[10px] uppercase tracking-widest">Divisas</div>
+                    </div>
+                    <div class="w-px h-8 bg-white/10"></div>
+                    <div class="text-center">
+                        <div class="text-2xl font-bold text-white">Cripto</div>
+                        <div class="text-[10px] uppercase tracking-widest">Digital</div>
+                    </div>
+                    <div class="w-px h-8 bg-white/10"></div>
+                    <div class="text-center">
+                        <div class="text-2xl font-bold text-white">89%</div>
+                        <div class="text-[10px] uppercase tracking-widest">Win Rate</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- WhatsApp Mockup -->
+            <div class="relative float-animation">
+                <div class="glass p-5 max-w-[360px] mx-auto shadow-2xl">
+                    <!-- App Bar -->
+                    <div class="flex items-center gap-3 mb-6 pb-4 border-b border-white/5">
+                        <div class="w-12 h-12 rounded-full bg-gradient-to-tr from-green-500 to-emerald-700 flex items-center justify-center">
+                            <i class="fa-solid fa-robot text-black text-xl"></i>
+                        </div>
+                        <div class="flex-1">
+                            <h3 class="font-bold text-sm tracking-wide">ALPHA CENTINEL BOT</h3>
+                            <p class="text-[10px] text-green-400 font-semibold uppercase tracking-tighter">● En línea ahora</p>
+                        </div>
+                        <div class="flex gap-4 text-gray-400">
+                            <i class="fa-solid fa-video text-sm"></i>
+                            <i class="fa-solid fa-phone text-sm"></i>
+                        </div>
+                    </div>
+
+                    <!-- Messages -->
+                    <div class="space-y-4 h-[440px] overflow-y-auto pr-2 custom-scrollbar">
+                        <!-- Forex Signal -->
+                        <div class="wa-bubble-in p-4 text-[13px] max-w-[95%] signal-forex border-l-4">
+                            <p class="text-blue-400 font-black mb-2 text-[10px] tracking-widest">🔵 FOREX - NUEVA SEÑAL</p>
+                            <div class="space-y-1 mb-3">
+                                <p class="flex justify-between border-b border-white/5 py-1 text-gray-300">ACTIVO: <span class="text-white font-bold">EUR/JPY</span></p>
+                                <p class="flex justify-between border-b border-white/5 py-1 text-gray-300">ACCIÓN: <span class="text-green-400 font-bold uppercase text-xs">BUY (COMPRA)</span></p>
+                                <p class="flex justify-between border-b border-white/5 py-1 text-gray-300">ENTRADA: <span class="text-white font-mono">162.450</span></p>
+                                <p class="flex justify-between py-1 text-gray-300">TP OBJETIVO: <span class="text-green-400 font-bold font-mono">163.200</span></p>
+                            </div>
+                            <span class="text-[9px] text-gray-500 mt-1 block text-right">14:20</span>
+                        </div>
+
+                        <!-- Cripto Signal -->
+                        <div class="wa-bubble-in p-4 text-[13px] max-w-[95%] signal-crypto border-l-4">
+                            <p class="text-yellow-500 font-black mb-2 text-[10px] tracking-widest">🟠 CRIPTO - SEÑAL VIP</p>
+                            <div class="space-y-1 mb-3">
+                                <p class="flex justify-between border-b border-white/5 py-1 text-gray-300">ACTIVO: <span class="text-white font-bold">BTC/USDT</span></p>
+                                <p class="flex justify-between border-b border-white/5 py-1 text-gray-300">ACCIÓN: <span class="text-green-400 font-bold uppercase text-xs">LONG (COMPRA)</span></p>
+                                <p class="flex justify-between border-b border-white/5 py-1 text-gray-300">ENTRADA: <span class="text-white font-mono">65,240.00</span></p>
+                                <p class="flex justify-between py-1 text-gray-300">TP FINAL: <span class="text-green-400 font-bold font-mono">68,500.00</span></p>
+                            </div>
+                            <span class="text-[9px] text-gray-500 mt-1 block text-right">15:10</span>
+                        </div>
+
+                        <div class="wa-bubble-in p-3 text-[13px] max-w-[85%] leading-snug">
+                            <p>✅ ¡TP1 ALCANZADO EN BTC! +5% de profit en spot. Asegura ganancias. 🔥</p>
+                            <span class="text-[9px] text-gray-500 mt-1 block text-right">16:45</span>
+                        </div>
+                    </div>
+
+                    <!-- Input Simulation -->
+                    <div class="mt-6 flex gap-2">
+                        <div class="flex-1 bg-white/5 rounded-full px-5 py-2.5 text-xs text-gray-400 border border-white/5 flex items-center justify-between">
+                            Hola, quiero entrar al grupo VIP
+                            <i class="fa-regular fa-face-smile"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="how" class="py-24 px-6 bg-white/[0.01]">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid md:grid-cols-2 gap-12 items-center mb-24">
+                <div>
+                    <h2 class="text-4xl font-extrabold mb-6">Domina el mercado de Divisas (Forex)</h2>
+                    <p class="text-gray-400 text-lg mb-8">Escaneamos los pares mayores y menores para encontrar patrones de liquidez institucional. No operamos al azar, operamos con confirmaciones claras.</p>
+                    <ul class="space-y-4">
+                        <li class="flex items-center gap-3 text-sm text-gray-300">
+                            <i class="fa-solid fa-check text-green-500"></i> Sesiones de Londres y New York
+                        </li>
+                        <li class="flex items-center gap-3 text-sm text-gray-300">
+                            <i class="fa-solid fa-check text-green-500"></i> Gestión de riesgo 1:2 y 1:3
+                        </li>
+                    </ul>
+                </div>
+                <div class="glass p-8 bg-blue-500/5 border-blue-500/20">
+                    <h3 class="text-blue-400 font-bold text-xl mb-4">Estrategia Forex</h3>
+                    <p class="text-gray-400 text-sm">Nuestro bot utiliza algoritmos de seguimiento de tendencia y Smart Money Concepts (SMC) para detectar dónde están entrando los bancos grandes.</p>
+                </div>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-12 items-center flex-row-reverse">
+                <div class="order-2 md:order-1 glass p-8 bg-yellow-500/5 border-yellow-500/20">
+                    <h3 class="text-yellow-500 font-bold text-xl mb-4">Estrategia Cripto</h3>
+                    <p class="text-gray-400 text-sm">Monitoreo constante de Bitcoin y Alcoins principales. Detectamos ballenas y volumen inusual antes de que el precio explote.</p>
+                </div>
+                <div class="order-1 md:order-2">
+                    <h2 class="text-4xl font-extrabold mb-6">Inversión en Cripto Activos</h2>
+                    <p class="text-gray-400 text-lg mb-8">Señales para Spot y Futuros. Aprovecha la volatilidad de las criptomonedas con entradas precisas que protegen tu capital.</p>
+                    <ul class="space-y-4">
+                        <li class="flex items-center gap-3 text-sm text-gray-300">
+                            <i class="fa-solid fa-check text-yellow-500"></i> Análisis de orden flow
+                        </li>
+                        <li class="flex items-center gap-3 text-sm text-gray-300">
+                            <i class="fa-solid fa-check text-yellow-500"></i> Alertas de breakouts confirmados
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="py-24 px-6">
+        <div class="max-w-5xl mx-auto glass p-12 text-center relative overflow-hidden">
+            <div class="absolute top-0 right-0 w-64 h-64 bg-green-500/10 rounded-full blur-[80px]"></div>
+            <h2 class="text-4xl md:text-5xl font-black mb-8 relative z-10 uppercase tracking-tighter">Acceso Limitado al VIP</h2>
+            <p class="text-xl text-gray-400 mb-10 max-w-2xl mx-auto relative z-10">
+                Solo 5 cupos disponibles para esta semana. Haz clic abajo para enviarme el mensaje y validar tu entrada.
+            </p>
+            <a href="https://wa.me/34604889057?text=Hola,%20quiero%20entrar%20al%20grupo%20VIP" target="_blank" class="inline-flex items-center gap-4 bg-green-500 text-black px-12 py-6 rounded-2xl font-black text-xl btn-glow relative z-10">
+                <i class="fa-brands fa-whatsapp text-3xl"></i> ENVIAR MENSAJE VIP
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 px-6 border-t border-white/5">
+        <div class="max-w-7xl mx-auto flex flex-col md:row items-center justify-between gap-8">
+            <div class="flex items-center gap-2">
+                <div class="w-8 h-8 bg-green-500 rounded-lg flex items-center justify-center">
+                    <i class="fa-solid fa-bolt-lightning text-black text-sm"></i>
+                </div>
+                <span class="font-bold text-lg tracking-tighter uppercase">Alpha Centinel</span>
+            </div>
+            <p class="text-gray-500 text-[10px] text-center uppercase tracking-widest">Soporte España: +34 604 88 90 57</p>
+        </div>
+    </footer>
+
+    <!-- Mobile Sticky CTA -->
+    <div class="md:hidden fixed bottom-6 left-1/2 -translate-x-1/2 w-[90%] z-50">
+        <a href="https://wa.me/34604889057?text=Hola,%20quiero%20entrar%20al%20grupo%20VIP" target="_blank" class="flex items-center justify-center gap-3 bg-green-500 text-black p-5 rounded-2xl font-black shadow-2xl btn-glow">
+            <i class="fa-brands fa-whatsapp text-2xl"></i> UNIRME AL GRUPO VIP
+        </a>
+    </div>
+
+</body>
+</html>
